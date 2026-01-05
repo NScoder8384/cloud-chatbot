@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Chat box */
+.chat-container {
+  width: 420px;
+  background: linear-gradient(135deg, #fff176, #fff9c4);
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  padding: 15px;
+}
+
+/* Header */
+.chat-header {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #4a148c;
+  margin-bottom: 10px;
+}
+
+/* Chat area */
+#chat-box {
+  height: 320px;
+  background: #fffde7;
+  border-radius: 10px;
+  padding: 10px;
+  overflow-y: auto;
+  border: 2px solid #fbc02d;
+}
+
+/* Messages */
+.user {
+  text-align: right;
+  color: #0d47a1;
+  margin: 6px 0;
+  font-weight: 600;
+}
+
+.bot {
+  text-align: left;
+  color: #6a1b9a;
+  margin: 6px 0;
+  font-weight: 600;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  margin-top: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #fbc02d;
+  outline: none;
+}
+
+button {
+  margin-left: 6px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #7e57c2;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #5e35b1;
+}
+
